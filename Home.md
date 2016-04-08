@@ -1,7 +1,7 @@
 Welcome to the EpidemiumDB wiki!
 
-This wiki is dedicated to all processes and collaborative work in connecting tools and community linked to EpidemiumDB. 
-A dedicated server has been installed by the Epidemium team and run a large set of different packages. 
+This wiki is **dedicated to all processes and collaborative work in connecting tools and community** linked to EpidemiumDB. 
+A dedicated server has been installed by the Epidemium team and run a large set of different packages (soon to be documented). 
 
 All the documentation about EpidemiumDB is available in the [Epidemium wiki dedicated page](http://wiki.epidemium.cc/wiki/EpidemiumDB)
 
