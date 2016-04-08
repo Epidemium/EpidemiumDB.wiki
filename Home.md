@@ -1,6 +1,6 @@
 Welcome to the EpidemiumDB wiki!
 
-This wiki is dedicated to all processes and collaborative work in connecting tools and community linked to EpidmeiumDB. 
+This wiki is dedicated to all processes and collaborative work in connecting tools and community linked to EpidemiumDB. 
 A dedicated server has been installed by the Epidemium team and run a large set of different packages. 
 
 # Team
